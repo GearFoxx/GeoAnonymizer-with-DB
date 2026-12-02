@@ -1,0 +1,31 @@
+# Временные файлы и кеш Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.sln.docstates
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+*.idb
+ipch/
+
+# Бинарные файлы БД и бэкапы (в репозитории остаётся только SQL-скрипт!)
+*.fdb
+*.FDB
+*.fbk
+*.FBK
